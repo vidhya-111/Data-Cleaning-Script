@@ -1,0 +1,58 @@
+[
+    {
+        "id": 101,
+        "name": "Aarav Sharma",
+        "email": "aarav.sharma@gmail.com",
+        "age": 29,
+        "city": "Mumbai"
+    },
+    {
+        "id": 102,
+        "name": "Priya Nair",
+        "email": "priya.nair@yahoo.com",
+        "age": 34,
+        "city": "Kochi"
+    },
+    {
+        "id": 105,
+        "name": "Vikram Singh",
+        "email": "vikram.singh@gmail.com",
+        "age": 52,
+        "city": "Jaipur"
+    },
+    {
+        "id": 108,
+        "name": "Meera Joshi",
+        "email": "meera.joshi@gmail.com",
+        "age": 23,
+        "city": "Pune"
+    },
+    {
+        "id": 111,
+        "name": "Rahul Verma",
+        "email": "rahul.verma@gmail.com",
+        "age": 45,
+        "city": "Delhi"
+    },
+    {
+        "id": 114,
+        "name": "Kavya Pillai",
+        "email": "kavya.pillai@gmail.com",
+        "age": 26,
+        "city": "Thiruvananthapuram"
+    },
+    {
+        "id": 116,
+        "name": "Ishita Bose",
+        "email": "ishita.bose@gmail.com",
+        "age": 30,
+        "city": "Kolkata"
+    },
+    {
+        "id": 118,
+        "name": "Neha Kapoor",
+        "email": "neha.kapoor@gmail.com",
+        "age": 48,
+        "city": "Chandigarh"
+    }
+]
